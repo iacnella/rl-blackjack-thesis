@@ -318,11 +318,11 @@ def main() -> None:
     out_dir = results_dir / "plots"
     out_dir.mkdir(parents=True, exist_ok=True)
 
-    plot_eval_roi_windows(runs, out_dir / "eval_roi_finestre.png")
+    plot_eval_roi_windows(runs, out_dir / "eval_roi_windows.png")
     plot_train_vs_eval_bars(runs, out_dir / "train_vs_eval_roi.png")
-    plot_outcomes_pie_grid(runs, out_dir / "esiti_torte_confronto.png")
-    plot_td_error_and_zoom(runs, out_dir / "td_error_andamento_e_zoom.png")
-    plot_execution_times(runs, out_dir / "tempi_esecuzione.png")
+    plot_outcomes_pie_grid(runs, out_dir / "outcomes_pie_comparison.png")
+    plot_td_error_and_zoom(runs, out_dir / "td_error_trend_and_zoom.png")
+    plot_execution_times(runs, out_dir / "execution_times.png")
     print(f"Metric plots saved to: {out_dir}")
 
 
