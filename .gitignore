@@ -1,0 +1,26 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Standalone scratch Q-tables from train.py / evaluate.py
+q_table_*.pkl
+
+# Uncomment below if you prefer not to track large compressed arrays on GitHub
+# results/*/*/histories.npz
+# results/*/*/q_table.pkl

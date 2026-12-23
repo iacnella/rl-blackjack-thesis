@@ -1,0 +1,36 @@
+{
+  "deck_mode": "1_deck_shoe",
+  "seed": 999,
+  "hyperparameters": {
+    "train_episodes": 1000000,
+    "eval_episodes": 1000000,
+    "log_interval": 100000,
+    "learning_rate": 0.01,
+    "discount_factor": 1.0,
+    "epsilon_start": 1.0,
+    "epsilon_min": 0.05,
+    "epsilon_decay": 0.99999
+  },
+  "train": {
+    "roi_percent": -6.60905,
+    "final_window_roi_percent": -3.849,
+    "final_td_error": 0.6655616653836638,
+    "wins": 416045,
+    "losses": 505138,
+    "pushes": 78817,
+    "natural_hands": 93981,
+    "elapsed_seconds": 13.68197630008217
+  },
+  "eval_greedy": {
+    "roi_percent": -2.18485,
+    "wins": 434847,
+    "losses": 480013,
+    "pushes": 85140,
+    "natural_hands": 94721,
+    "elapsed_seconds": 7.037160500069149
+  },
+  "artifacts": {
+    "q_table_pkl": "C:\\Users\\aleia\\Desktop\\progetto_tesi_blackjack\\results\\1_deck_shoe\\seed_999\\q_table.pkl",
+    "histories_npz": "C:\\Users\\aleia\\Desktop\\progetto_tesi_blackjack\\results\\1_deck_shoe\\seed_999\\histories.npz"
+  }
+}

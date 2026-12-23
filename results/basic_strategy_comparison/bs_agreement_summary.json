@@ -1,0 +1,29 @@
+{
+  "infinite": {
+    "per_seed_percent": {
+      "seed_42": 94.0,
+      "seed_123": 96.0,
+      "seed_999": 95.5
+    },
+    "mean_percent": 95.17,
+    "std_percent": 0.85
+  },
+  "8_decks_shoe": {
+    "per_seed_percent": {
+      "seed_42": 96.5,
+      "seed_123": 94.0,
+      "seed_999": 96.0
+    },
+    "mean_percent": 95.5,
+    "std_percent": 1.08
+  },
+  "1_deck_shoe": {
+    "per_seed_percent": {
+      "seed_42": 95.0,
+      "seed_123": 98.0,
+      "seed_999": 96.5
+    },
+    "mean_percent": 96.5,
+    "std_percent": 1.22
+  }
+}
